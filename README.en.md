@@ -11,7 +11,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=Just%20building%20whatever%20sparks%20curiosity%20for%20fun&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=780&height=96&lines=%24%20whoami;Just%20building%20whatever%20sparks%20curiosity%20for%20fun;Hi%2C%20I%27m%20Bigad.;%EC%B7%A8%EB%AF%B8%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EA%B2%83%EB%93%A4%EC%9D%98%20%EA%B8%B0%EB%A1%9D" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;Just%20building%20whatever%20sparks%20curiosity%20for%20fun;Hi%2C%20I%27m%20Bigad.;%EC%B7%A8%EB%AF%B8%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EA%B2%83%EB%93%A4%EC%9D%98%20%EA%B8%B0%EB%A1%9D" alt="typing" />
 
 <a href="https://github.com/bigad2007?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=FOLLOWERS&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=00F5D4&labelColor=000000&style=for-the-badge" alt="followers" /></a>
 <a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=9B5DE5&labelColor=000000&style=for-the-badge" alt="repos" /></a>
@@ -53,15 +53,15 @@ What I reach for right now — need it, learn it, ship it.
 
 **Language**
 
-<img src="https://img.shields.io/badge/JavaScript-00F5D4?style=for-the-badge&labelColor=000000&logo=javascript&logoColor=000000" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-00F5D4?style=for-the-badge&labelColor=000000&logo=python&logoColor=000000" alt="Python" /> <img src="https://img.shields.io/badge/HTML5-9B5DE5?style=for-the-badge&labelColor=000000&logo=html5&logoColor=000000" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-9B5DE5?style=for-the-badge&labelColor=000000&logo=css3&logoColor=000000" alt="CSS3" /> <img src="https://img.shields.io/badge/Lua-9B5DE5?style=for-the-badge&labelColor=000000&logo=lua&logoColor=000000" alt="Lua" />
+<img src="https://img.shields.io/badge/JavaScript-00F5D4?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-00F5D4?style=for-the-badge&logo=python&logoColor=000000" alt="Python" /> <img src="https://img.shields.io/badge/HTML5-9B5DE5?style=for-the-badge&logo=html5&logoColor=000000" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-9B5DE5?style=for-the-badge&logo=css3&logoColor=000000" alt="CSS3" /> <img src="https://img.shields.io/badge/Lua-9B5DE5?style=for-the-badge&logo=lua&logoColor=000000" alt="Lua" />
 
 **Platform & Library**
 
-<img src="https://img.shields.io/badge/Chrome_Extension-00F5D4?style=for-the-badge&labelColor=000000&logo=googlechrome&logoColor=000000" alt="Chrome Extension" /> <img src="https://img.shields.io/badge/Manifest_V3-9B5DE5?style=for-the-badge&labelColor=000000&logo=chromewebstore&logoColor=000000" alt="Manifest V3" /> <img src="https://img.shields.io/badge/discord.py-00F5D4?style=for-the-badge&labelColor=000000&logo=discord&logoColor=000000" alt="discord.py" /> <img src="https://img.shields.io/badge/Node.js-9B5DE5?style=for-the-badge&labelColor=000000&logo=nodedotjs&logoColor=000000" alt="Node.js" /> <img src="https://img.shields.io/badge/Leaflet-00F5D4?style=for-the-badge&labelColor=000000&logo=leaflet&logoColor=000000" alt="Leaflet" /> <img src="https://img.shields.io/badge/Groq_API-9B5DE5?style=for-the-badge&labelColor=000000&logo=groq&logoColor=000000" alt="Groq API" />
+<img src="https://img.shields.io/badge/Chrome_Extension-00F5D4?style=for-the-badge&logo=googlechrome&logoColor=000000" alt="Chrome Extension" /> <img src="https://img.shields.io/badge/Manifest_V3-9B5DE5?style=for-the-badge&logo=chromewebstore&logoColor=000000" alt="Manifest V3" /> <img src="https://img.shields.io/badge/discord.py-00F5D4?style=for-the-badge&logo=discord&logoColor=000000" alt="discord.py" /> <img src="https://img.shields.io/badge/Node.js-9B5DE5?style=for-the-badge&logo=nodedotjs&logoColor=000000" alt="Node.js" /> <img src="https://img.shields.io/badge/Leaflet-00F5D4?style=for-the-badge&logo=leaflet&logoColor=000000" alt="Leaflet" /> <img src="https://img.shields.io/badge/Groq_API-9B5DE5?style=for-the-badge&logo=groq&logoColor=000000" alt="Groq API" />
 
 **Tooling**
 
-<img src="https://img.shields.io/badge/Git-00F5D4?style=for-the-badge&labelColor=000000&logo=git&logoColor=000000" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-9B5DE5?style=for-the-badge&labelColor=000000&logo=github&logoColor=000000" alt="GitHub" /> <img src="https://img.shields.io/badge/GitHub_Actions-00F5D4?style=for-the-badge&labelColor=000000&logo=githubactions&logoColor=000000" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Git-00F5D4?style=for-the-badge&logo=git&logoColor=000000" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-9B5DE5?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub" /> <img src="https://img.shields.io/badge/GitHub_Actions-00F5D4?style=for-the-badge&logo=githubactions&logoColor=000000" alt="GitHub Actions" />
 
 </div>
 
@@ -101,7 +101,7 @@ Numbers are just numbers. What I actually built is what stays.
 
 <br/><br/>
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=bigad2007&show_icons=true&include_all_commits=true&bg_color=000000&title_color=00F5D4&icon_color=9B5DE5&text_color=c9d6df&hide_border=true" alt="stats" />
+<img height="168" src="https://github-readme-stats.vercel.app/api?username=bigad2007&show_icons=true&bg_color=000000&title_color=00F5D4&icon_color=9B5DE5&text_color=c9d6df&hide_border=true" alt="stats" />
 <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bigad2007&layout=compact&langs_count=8&card_width=360&bg_color=000000&title_color=00F5D4&text_color=c9d6df&hide_border=true" alt="top languages" />
 
 <br/>
@@ -110,12 +110,12 @@ Numbers are just numbers. What I actually built is what stays.
 
 <br/><br/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bigad2007&theme=github_dark" alt="activity" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bigad2007&theme=radical" alt="activity" />
 
 <br/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bigad2007&theme=github_dark&utcOffset=9" alt="productive time" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bigad2007&theme=github_dark" alt="repos per language" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bigad2007&theme=radical&utcOffset=9" alt="productive time" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bigad2007&theme=radical" alt="repos per language" />
 
 </div>
 
