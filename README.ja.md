@@ -133,6 +133,6 @@ Hi, I'm Bigad.
 
 <a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%82%92%E3%81%99%E3%81%B9%E3%81%A6%E8%A6%8B%E3%82%8B-9B5DE5?style=for-the-badge&labelColor=000000&logo=github&logoColor=00F5D4" alt="repositories" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&section=footer&color=0:000000,50:0d0221,100:000000&stroke=00F5D4&strokeWidth=1" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&section=footer&color=0:000000,50:0d0221,100:000000&stroke=00F5D4&strokeWidth=1&text=exit%200&fontSize=32&fontColor=00F5D4" alt="" />
 
 </div>
