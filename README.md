@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Bigadeu&fontSize=72&fontAlignY=34&animation=fadeIn&fontColor=e6f7ff&desc=Automation%20%C2%B7%20Discord%20Bots%20%C2%B7%20Chrome%20Extensions&descAlignY=57&descSize=17" alt="Bigadeu" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Bigadeu&fontSize=72&fontAlignY=41&fontColor=e6f7ff&desc=Automation%20%C2%B7%20Discord%20Bots%20%C2%B7%20Chrome%20Extensions&descAlignY=64&descSize=18&animation=fadeIn" alt="Bigadeu" />
 
 <a href="https://github.com/bigad2007"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4CC9F0&center=true&vCenter=true&width=620&lines=Automation+tools+%26+Discord+bots;Chrome+extensions+%26+security+experiments;Small+tools+that+actually+work" alt="typing" /></a>
 
@@ -106,6 +106,6 @@ $ whoami
 
 <a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/See_all_repositories-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="repositories" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4CC9F0,100:2c5364&height=110&section=footer" alt="footer" />
 
 </div>
