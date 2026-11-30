@@ -1,17 +1,18 @@
 <!-- ══════════════════════════════════════════════════════════
      BIGAD · profile  ·  dark cyber edition
-     README.md (한국어)  ·  README.en.md  ·  README.ja.md
+     README.md (한국어)  ·  README.en.md  ·  README.ja.md  ·  README.ar.md
      ══════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-00F5D4?style=for-the-badge&labelColor=000000&logoColor=000000" alt="한국어" /></a>
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-9B5DE5?style=for-the-badge&labelColor=000000&logoColor=000000" alt="English" /></a>
+<a href="https://github.com/bigad2007/bigad2007/blob/main/README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-9B5DE5?style=for-the-badge&labelColor=000000&logoColor=000000" alt="한국어" /></a>
+<a href="https://github.com/bigad2007/bigad2007/blob/main/README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-00F5D4?style=for-the-badge&labelColor=000000&logoColor=000000" alt="English" /></a>
 <a href="https://github.com/bigad2007/bigad2007/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-9B5DE5?style=for-the-badge&labelColor=000000&logoColor=000000" alt="日本語" /></a>
+<a href="https://github.com/bigad2007/bigad2007/blob/main/README.ar.md"><img src="https://img.shields.io/badge/%F0%9F%87%B8%F0%9F%87%A6_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-9B5DE5?style=for-the-badge&labelColor=000000&logoColor=000000" alt="العربية" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=Just%20building%20whatever%20sparks%20curiosity%20for%20fun&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=Building%20whatever%20sparks%20curiosity&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;Just%20building%20whatever%20sparks%20curiosity%20for%20fun;Hi%2C%20I%27m%20Bigad.;%EC%B7%A8%EB%AF%B8%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EA%B2%83%EB%93%A4%EC%9D%98%20%EA%B8%B0%EB%A1%9D" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;Building%20whatever%20sparks%20curiosity;Hi%2C%20I%27m%20Bigad.;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%86%D8%A7%20Bigad." alt="typing" />
 
 <a href="https://github.com/bigad2007?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=FOLLOWERS&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=00F5D4&labelColor=000000&style=for-the-badge" alt="followers" /></a>
 <a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=9B5DE5&labelColor=000000&style=for-the-badge" alt="repos" /></a>
@@ -28,7 +29,7 @@ bigad@darknet:~$ whoami
 
   NAME    Bigad   ·   @bigad2007
   MODE    hobby coder   ·   night shift   ·   curiosity-driven
-  DOING   If something sounds fun, I build it. If it stops being fun, on to the next.
+  DOING   If something catches my eye, I dive in — and move on when it stops being fun.
   STACK   JavaScript · Python · HTML/CSS · a little Lua
   STATUS  [■■■■■■□□□□]  always one side project deep
 ```
@@ -37,9 +38,25 @@ bigad@darknet:~$ whoami
 Hi, I'm Bigad.
 안녕하세요, Bigad입니다.
 こんにちは、Bigadです。
+مرحبًا، أنا Bigad.
 
-Just building whatever sparks curiosity for fun / 취미로 만들고 싶은 걸 마음대로 만드는 사람.
+Building whatever sparks curiosity.
+꽂히는 걸 그때그때 코드로 옮깁니다.
+気になったものを気ままに形にしています。
+أبني ما يثير فضولي بدافع الشغف.
 ```
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `$ ./bigad --avatar`
+
+<div align="center">
+
+<img src="assets/character.png" width="45%" alt="Bigad · dark cyber avatar" />
+
+<sub><code>bigad@darknet:~$ ./bigad --avatar</code> · dark cyber edition</sub>
+
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -124,9 +141,10 @@ Numbers are just numbers. What I actually built is what stays.
 <div align="center">
 
 ```txt
-> Just building whatever sparks curiosity for fun.
-> 취미로 만들고 싶은 걸 마음대로 만드는 사람.
-> 趣味で作りたいものを自由に作る人。
+> Building whatever sparks curiosity.
+> 꽂히는 걸 그때그때 코드로 옮깁니다.
+> 気になったものを気ままに形にしています。
+> أبني ما يثير فضولي بدافع الشغف.
 ```
 
 Reach me on GitHub — issues and PRs welcome.
