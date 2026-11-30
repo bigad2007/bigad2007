@@ -12,7 +12,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=%D8%A3%D8%A8%D9%86%D9%8A%20%D9%85%D8%A7%20%D9%8A%D8%AB%D9%8A%D8%B1%20%D9%81%D8%B6%D9%88%D9%84%D9%8A%20%D8%A8%D8%AF%D8%A7%D9%81%D8%B9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%81&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;%D8%A3%D8%A8%D9%86%D9%8A%20%D9%85%D8%A7%20%D9%8A%D8%AB%D9%8A%D8%B1%20%D9%81%D8%B6%D9%88%D9%84%D9%8A%20%D8%A8%D8%AF%D8%A7%D9%81%D8%B9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%81;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%86%D8%A7%20Bigad.;Hi%2C%20I%27m%20Bigad.;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;%D8%A3%D8%A8%D9%86%D9%8A%20%D9%85%D8%A7%20%D9%8A%D8%AB%D9%8A%D8%B1%20%D9%81%D8%B6%D9%88%D9%84%D9%8A%20%D8%A8%D8%AF%D8%A7%D9%81%D8%B9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%81;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%83%D9%85;Hi%2C%20I%27m%20Bigad.;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82" alt="typing" />
 
 <a href="https://github.com/bigad2007?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=FOLLOWERS&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=00F5D4&labelColor=000000&style=for-the-badge" alt="followers" /></a>
 <a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=9B5DE5&labelColor=000000&style=for-the-badge" alt="repos" /></a>
@@ -36,7 +36,7 @@ bigad@darknet:~$ whoami
 ```
 
 ```txt
-مرحبًا، أنا Bigad.
+مرحبًا بكم
 Hi, I'm Bigad.
 안녕하세요, Bigad입니다.
 こんにちは、Bigadです。
