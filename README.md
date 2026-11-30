@@ -1,111 +1,138 @@
+<!-- ══════════════════════════════════════════════════════════
+     BIGAD · profile  ·  dark cyber edition
+     README.md (한국어)  ·  README.en.md  ·  README.ja.md
+     ══════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Bigadeu&fontSize=72&fontAlignY=41&fontColor=e6f7ff&desc=Automation%20%C2%B7%20Discord%20Bots%20%C2%B7%20Chrome%20Extensions&descAlignY=64&descSize=18&animation=fadeIn" alt="Bigadeu" />
+<a href="https://github.com/bigad2007/bigad2007/blob/main/README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-00F5D4?style=for-the-badge&labelColor=000000&logoColor=000000" alt="한국어" /></a>
+<a href="https://github.com/bigad2007/bigad2007/blob/main/README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-9B5DE5?style=for-the-badge&labelColor=000000&logoColor=000000" alt="English" /></a>
+<a href="https://github.com/bigad2007/bigad2007/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-9B5DE5?style=for-the-badge&labelColor=000000&logoColor=000000" alt="日本語" /></a>
 
-<a href="https://github.com/bigad2007"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4CC9F0&center=true&vCenter=true&width=620&lines=Automation+tools+%26+Discord+bots;Chrome+extensions+%26+security+experiments;Small+tools+that+actually+work" alt="typing" /></a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=%EC%B7%A8%EB%AF%B8%EB%A1%9C%20%EB%A7%8C%EB%93%A4%EA%B3%A0%20%EC%8B%B6%EC%9D%80%20%EA%B1%B8%20%EB%A7%88%EC%9D%8C%EB%8C%80%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%82%AC%EB%9E%8C&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=780&height=96&lines=%24%20whoami;Just%20building%20whatever%20sparks%20curiosity%20for%20fun;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82" alt="typing" />
 
-<a href="https://github.com/bigad2007"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=followers&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=2c5364&style=for-the-badge&labelColor=0f2027" alt="followers" /></a>
-<a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=2c5364&style=for-the-badge&labelColor=0f2027" alt="repos" /></a>
-<img src="https://komarev.com/ghpvc/?username=bigad2007&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="views" />
+<a href="https://github.com/bigad2007?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=FOLLOWERS&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=00F5D4&labelColor=000000&style=for-the-badge" alt="followers" /></a>
+<a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=9B5DE5&labelColor=000000&style=for-the-badge" alt="repos" /></a>
+<img src="https://komarev.com/ghpvc/?username=bigad2007&style=for-the-badge&color=00F5D4&labelColor=0d0221&label=PROFILE+VIEWS" alt="profile views" />
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `$ whoami`
 
 ```txt
-$ whoami
+bigad@darknet:~$ whoami
 
-  Bigadeu  ·  @bigad2007
-
-  자동화 도구, 디스코드 봇, 크롬 확장 프로그램, 그리고 보안 실험을 만듭니다.
-  아이디어를 "바로 돌아가는 작은 도구"로 만드는 걸 좋아합니다.
-
-  Building automation tools, Discord bots, Chrome extensions & security experiments.
+  NAME    Bigad   ·   @bigad2007
+  MODE    hobby coder   ·   night shift   ·   curiosity-driven
+  DOING   만들고 싶은 게 생기면 일단 만들고, 재미없으면 다음으로.
+  STACK   JavaScript · Python · HTML/CSS · a little Lua
+  STATUS  [■■■■■■□□□□]  always one side project deep
 ```
 
-<br/>
+```txt
+안녕하세요, Bigad입니다.
+Hi, I'm Bigad.
+こんにちは、Bigadです。
 
-## 🛠 Tech Stack
+취미로 만들고 싶은 걸 마음대로 만드는 사람 / Just building whatever sparks curiosity for fun.
+```
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `$ ls ~/stack`
 
 <div align="center">
+
+지금 편하게 쓰는 것들 — need it, learn it, ship it.
+
+<br/><br/>
 
 **Language**
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
+<img src="https://img.shields.io/badge/JavaScript-00F5D4?style=for-the-badge&labelColor=000000&logo=javascript&logoColor=000000" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-00F5D4?style=for-the-badge&labelColor=000000&logo=python&logoColor=000000" alt="Python" /> <img src="https://img.shields.io/badge/HTML5-9B5DE5?style=for-the-badge&labelColor=000000&logo=html5&logoColor=000000" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-9B5DE5?style=for-the-badge&labelColor=000000&logo=css3&logoColor=000000" alt="CSS3" /> <img src="https://img.shields.io/badge/Lua-9B5DE5?style=for-the-badge&labelColor=000000&logo=lua&logoColor=000000" alt="Lua" />
 
 **Platform & Library**
 
-<img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
-<img src="https://img.shields.io/badge/Manifest_V3-000000?style=for-the-badge&logo=chromewebstore&logoColor=white" alt="Manifest V3" />
-<img src="https://img.shields.io/badge/Discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord.py" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
-<img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq API" />
+<img src="https://img.shields.io/badge/Chrome_Extension-00F5D4?style=for-the-badge&labelColor=000000&logo=googlechrome&logoColor=000000" alt="Chrome Extension" /> <img src="https://img.shields.io/badge/Manifest_V3-9B5DE5?style=for-the-badge&labelColor=000000&logo=chromewebstore&logoColor=000000" alt="Manifest V3" /> <img src="https://img.shields.io/badge/discord.py-00F5D4?style=for-the-badge&labelColor=000000&logo=discord&logoColor=000000" alt="discord.py" /> <img src="https://img.shields.io/badge/Node.js-9B5DE5?style=for-the-badge&labelColor=000000&logo=nodedotjs&logoColor=000000" alt="Node.js" /> <img src="https://img.shields.io/badge/Leaflet-00F5D4?style=for-the-badge&labelColor=000000&logo=leaflet&logoColor=000000" alt="Leaflet" /> <img src="https://img.shields.io/badge/Groq_API-9B5DE5?style=for-the-badge&labelColor=000000&logo=groq&logoColor=000000" alt="Groq API" />
 
 **Tooling**
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Git-00F5D4?style=for-the-badge&labelColor=000000&logo=git&logoColor=000000" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-9B5DE5?style=for-the-badge&labelColor=000000&logo=github&logoColor=000000" alt="GitHub" /> <img src="https://img.shields.io/badge/GitHub_Actions-00F5D4?style=for-the-badge&labelColor=000000&logo=githubactions&logoColor=000000" alt="GitHub Actions" />
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured Projects
+## `$ ls ~/projects`
+
+<div align="center">전부 취미로 시작한 것들. 쓸모보다 재미가 먼저.</div>
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
-| **[🌐 Real-Time Screen Translator](https://github.com/bigad2007/Real-Time-Screen-Translator-Chrome-Extension)** | 드래그한 텍스트와 페이지 전체 텍스트 요소를 실시간으로 오버레이 번역하는 크롬 확장 (Manifest V3) | `JavaScript` `CSS` `MV3` |
-| **[🚻 화장실 지도](https://github.com/bigad2007/hwajangsil-jido)** · [Live](https://bigad2007.github.io/hwajangsil-jido/) | 전국 공중화장실 5만 5천여 곳을 내 위치 기준으로 찾아주는 지도 웹앱 — 필터·길안내·리뷰 | `HTML` `Leaflet` `OSRM` |
-| **[⚖️ Discord Judge Bot](https://github.com/bigad2007/Discord-Judge-Bot)** | 신고 → 증거 → 반론 → AI 판결 → 타임아웃 집행까지 진행하는 교육용 모더레이션 봇 | `Python` `discord.py` `Groq` |
-| **[🛰 MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | 실시간 세계 분쟁·군사 상황을 추적하는 오픈소스 인텔리전스 대시보드 | `HTML` `JavaScript` |
-| **[🤖 bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | URL 하나로 로그인·버튼·링크·폼·성능까지 자동 점검하는 웹 QA 봇 | `HTML` `JavaScript` |
+| 🌐 **[Real-Time Screen Translator](https://github.com/bigad2007/Real-Time-Screen-Translator-Chrome-Extension)** | 드래그한 텍스트와 페이지 전체를 실시간으로 오버레이 번역하는 크롬 확장 (Manifest V3) | `JavaScript` `CSS` `MV3` |
+| 🚻 **[화장실 지도](https://github.com/bigad2007/hwajangsil-jido)** · [Live](https://bigad2007.github.io/hwajangsil-jido/) | 전국 공중화장실 5만 5천여 곳을 내 위치 기준으로 찾아주는 지도 웹앱 — 필터·길안내·리뷰 | `HTML` `Leaflet` `OSRM` |
+| ⚖️ **[Discord Judge Bot](https://github.com/bigad2007/Discord-Judge-Bot)** | 신고 → 증거 → 반론 → AI 판결 → 타임아웃 집행까지 진행하는 교육용 모더레이션 봇 | `Python` `discord.py` `Groq` |
+| 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | 실시간 세계 분쟁·군사 상황을 추적하는 오픈소스 인텔리전스 대시보드 | `HTML` `JavaScript` |
+| 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | URL 하나로 로그인·버튼·링크·폼·성능까지 자동 점검하는 웹 QA 봇 | `HTML` `JavaScript` |
 
 <details>
-<summary><b>더 보기 — experiments & tooling</b></summary>
+<summary><b>더 보기 — 작은 실험들</b></summary>
 
 <br/>
 
-- **[HackScan](https://github.com/bigad2007/HackScan)** · [Live](https://bigad2007.github.io/HackScan/) — AI 기반 게임 핵 의심 플레이 영상 분석 (교육용)
-- **[multi-game-presence](https://github.com/bigad2007/multi-game-presence)** — 실행 중인 게임을 감지해 디스코드 Rich Presence를 자동 전환
-- **[discord-playtime-badge-farmer](https://github.com/bigad2007/discord-playtime-badge-farmer)** — 게이트웨이 세션으로 플레이타임 배지 시간을 누적하는 연구용 도구
 - **[korea-API](https://github.com/bigad2007/korea-API)** — 한국 공공·금융·지도 공식 API 링크 모음
+- **[multi-game-presence](https://github.com/bigad2007/multi-game-presence)** — 실행 중인 게임을 감지해 디스코드 Rich Presence를 자동 전환
 - **[sentinel-ai-platform](https://github.com/bigad2007/sentinel-ai-platform)** — AI 기반 실시간 보안 분석·위협 탐지 대시보드 설계
+- **[Real-time-translator](https://github.com/bigad2007/Real-time-translator)** — 실시간 번역 웹앱 (크롬 확장 이전 버전)
 
 </details>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 📊 GitHub Stats
+## `$ ./stats --live`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bigad2007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=4CC9F0&icon_color=4CC9F0&text_color=c9d6df" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bigad2007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=4CC9F0&text_color=c9d6df&langs_count=8" alt="top langs" />
+숫자는 참고만. 결국 만든 게 남는다.
+
+<br/><br/>
+
+<img height="168" src="https://github-readme-stats.vercel.app/api?username=bigad2007&show_icons=true&include_all_commits=true&bg_color=000000&title_color=00F5D4&icon_color=9B5DE5&text_color=c9d6df&hide_border=true" alt="stats" />
+<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bigad2007&layout=compact&langs_count=8&card_width=360&bg_color=000000&title_color=00F5D4&text_color=c9d6df&hide_border=true" alt="top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=bigad2007&theme=tokyonight&hide_border=true&background=0F2027&ring=4CC9F0&fire=4CC9F0&currStreakLabel=4CC9F0&sideLabels=c9d6df&dates=63737f" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=bigad2007&background=000000&ring=00F5D4&fire=9B5DE5&currStreakNum=00F5D4&currStreakLabel=00F5D4&sideLabels=9B5DE5&sideNums=c9d6df&dates=777777&hide_border=true" alt="streak" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bigad2007&theme=github_dark" alt="activity" />
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bigad2007&theme=github_dark&utcOffset=9" alt="productive time" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bigad2007&theme=github_dark" alt="repos per language" />
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
 ```txt
-> 좋은 도구는 조용하다. — quiet tools, loud results.
+> 취미로 만들고 싶은 걸 마음대로 만드는 사람.
+> Just building whatever sparks curiosity for fun.
+> 趣味で作りたいものを自由に作る人。
 ```
 
-<a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/See_all_repositories-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="repositories" /></a>
+연락은 GitHub로 — 이슈나 PR 환영.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4CC9F0,100:2c5364&height=110&section=footer" alt="footer" />
+<a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/%EC%A0%84%EC%B2%B4_%EB%A0%88%ED%8F%AC_%EB%B3%B4%EA%B8%B0-9B5DE5?style=for-the-badge&labelColor=000000&logo=github&logoColor=00F5D4" alt="repositories" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&section=footer&color=0:000000,50:0d0221,100:000000&stroke=00F5D4&strokeWidth=1" alt="" />
 
 </div>
