@@ -10,9 +10,9 @@
 <a href="https://github.com/bigad2007/bigad2007/blob/main/README.ja.md"><img src="assets/lang/ja.svg" height="28" alt="日本語" /></a>
 <a href="https://github.com/bigad2007/bigad2007/blob/main/README.ar.md"><img src="assets/lang/ar.svg" height="28" alt="العربية" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=%EA%BD%82%ED%9E%88%EB%8A%94%20%EA%B1%B8%20%EA%B7%B8%EB%95%8C%EA%B7%B8%EB%95%8C%20%EC%BD%94%EB%93%9C%EB%A1%9C%20%EC%98%AE%EA%B8%B0%EB%8A%94%20%EC%82%AC%EB%9E%8C&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=%EC%B7%A8%EB%AF%B8%EB%A1%9C%20%EC%BD%94%EB%94%A9%ED%95%A9%EB%8B%88%EB%8B%A4&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=9B5DE5&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;%EA%BD%82%ED%9E%88%EB%8A%94%20%EA%B1%B8%20%EA%B7%B8%EB%95%8C%EA%B7%B8%EB%95%8C%20%EC%BD%94%EB%93%9C%EB%A1%9C%20%EC%98%AE%EA%B9%81%EB%8B%88%EB%8B%A4;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;Hi%2C%20I%27m%20Bigad.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%83%D9%85" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=9B5DE5&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;Hi%2C%20I%27m%20Bigad.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%83%D9%85" alt="typing" />
 
 <a href="https://github.com/bigad2007?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=FOLLOWERS&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=00F5D4&labelColor=000000&style=for-the-badge" alt="followers" /></a>
 <a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=9B5DE5&labelColor=000000&style=for-the-badge" alt="repos" /></a>
@@ -29,10 +29,8 @@
 bigad@darknet:~$ whoami
 
   NAME    Bigad   ·   @bigad2007
-  MODE    hobby coder   ·   night shift   ·   curiosity-driven
-  DOING   꽂히는 게 있으면 일단 손대 보고, 재미없으면 다음으로.
   STACK   JavaScript · Python · HTML/CSS · a little Lua
-  STATUS  [■■■■■■□□□□]  always one side project deep
+  MODE    side projects   ·   mostly at night
 ```
 
 ```txt
@@ -40,24 +38,7 @@ bigad@darknet:~$ whoami
 Hi, I'm Bigad.
 こんにちは、Bigadです。
 مرحبًا بكم
-
-꽂히는 걸 그때그때 코드로 옮깁니다.
-Building whatever sparks curiosity.
-気になったものを気ままに形にしています。
-أبني ما يثير فضولي بدافع الشغف.
 ```
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## `$ ./bigad --avatar`
-
-<div align="center">
-
-<img src="assets/character.png" width="45%" alt="Bigad · dark cyber avatar" />
-
-<sub><code>bigad@darknet:~$ ./bigad --avatar</code> · 다크 사이버 에디션</sub>
-
-</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -65,7 +46,7 @@ Building whatever sparks curiosity.
 
 <div align="center">
 
-지금 편하게 쓰는 것들 — need it, learn it, ship it.
+지금 쓰는 것들.
 
 <br/><br/>
 
@@ -87,7 +68,7 @@ Building whatever sparks curiosity.
 
 ## `$ ls ~/projects`
 
-<div align="center">전부 취미로 시작한 것들. 쓸모보다 재미가 먼저.</div>
+<div align="center">직접 만든 것들.</div>
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
@@ -115,10 +96,6 @@ Building whatever sparks curiosity.
 
 <div align="center">
 
-숫자는 참고만. 결국 만든 게 남는다.
-
-<br/><br/>
-
 <img height="168" src="https://github-readme-stats.vercel.app/api?username=bigad2007&show_icons=true&hide=contribs&hide_rank=true&bg_color=000000&title_color=00F5D4&icon_color=9B5DE5&text_color=c9d6df&hide_border=true" alt="stats" />
 <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bigad2007&layout=compact&langs_count=8&card_width=420&bg_color=000000&title_color=00F5D4&text_color=c9d6df&hide_border=true" alt="top languages" />
 
@@ -140,13 +117,6 @@ Building whatever sparks curiosity.
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-
-```txt
-> 꽂히는 걸 그때그때 코드로 옮깁니다.
-> Building whatever sparks curiosity.
-> 気になったものを気ままに形にしています。
-> أبني ما يثير فضولي بدافع الشغف.
-```
 
 연락은 GitHub로 — 이슈나 PR 환영.
 
