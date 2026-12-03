@@ -75,6 +75,7 @@ Hi, I'm Bigad.
 | ⚖️ **[Discord 裁决机器人](https://github.com/bigad2007/Discord-Judge-Bot)** | 从举报 → 证据 → 申辩 → AI 判定 → 禁言执行，全流程的教学用管理机器人 | `Python` `discord.py` `Groq` |
 | 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | 实时追踪全球冲突与军事动态的开源情报面板 | `HTML` `JavaScript` |
 | 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | 输入一个 URL，自动检查登录、按钮、链接、表单和性能的网页 QA 机器人 | `HTML` `JavaScript` |
+| 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [Live](https://bigad2007.github.io/moto-atelier/) | 把 8 个品牌、31 台摩托车陈列成暗色展厅的档案 —— 1969 至 2027 年，规格、多角度照片、四种语言 | `HTML` `CSS` `JavaScript` |
 
 <details>
 <summary><b>更多 — 小实验</b></summary>
