@@ -1,14 +1,11 @@
 <!-- ══════════════════════════════════════════════════════════
      BIGAD · profile  ·  dark cyber edition
-     README.md (한국어)  ·  README.en.md  ·  README.ja.md  ·  README.ar.md
+     README.md (English)  ·  README.ko.md  ·  README.ja.md  ·  README.zh.md  ·  README.ar.md
      ══════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.md"><img src="assets/lang/ko.svg" height="28" alt="한국어" /></a>
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.en.md"><img src="assets/lang/en.svg" height="28" alt="English" /></a>
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.ja.md"><img src="assets/lang/ja-on.svg" height="28" alt="日本語" /></a>
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.ar.md"><img src="assets/lang/ar.svg" height="28" alt="العربية" /></a>
+<p><a href="README.md">English</a> · <a href="README.ko.md">한국어</a> · <b>日本語</b> · <a href="README.zh.md">中文</a> · <a href="README.ar.md">العربية</a></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=%E8%B6%A3%E5%91%B3%E3%81%A7%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
 

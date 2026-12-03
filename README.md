@@ -1,18 +1,15 @@
 <!-- ══════════════════════════════════════════════════════════
      BIGAD · profile  ·  dark cyber edition
-     README.md (한국어)  ·  README.en.md  ·  README.ja.md  ·  README.ar.md
+     README.md (English)  ·  README.ko.md  ·  README.ja.md  ·  README.zh.md  ·  README.ar.md
      ══════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.md"><img src="assets/lang/ko-on.svg" height="28" alt="한국어" /></a>
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.en.md"><img src="assets/lang/en.svg" height="28" alt="English" /></a>
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.ja.md"><img src="assets/lang/ja.svg" height="28" alt="日本語" /></a>
-<a href="https://github.com/bigad2007/bigad2007/blob/main/README.ar.md"><img src="assets/lang/ar.svg" height="28" alt="العربية" /></a>
+<p><b>English</b> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh.md">中文</a> · <a href="README.ar.md">العربية</a></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=%EC%B7%A8%EB%AF%B8%EB%A1%9C%20%EC%BD%94%EB%94%A9%ED%95%A9%EB%8B%88%EB%8B%A4&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=Coding%20as%20a%20hobby&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=9B5DE5&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;Hi%2C%20I%27m%20Bigad.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%83%D9%85" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=9B5DE5&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;Hi%2C%20I%27m%20Bigad.;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%83%D9%85" alt="typing" />
 
 <a href="https://github.com/bigad2007?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=FOLLOWERS&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=00F5D4&labelColor=000000&style=for-the-badge" alt="followers" /></a>
 <a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?logo=github&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbigad2007&color=9B5DE5&labelColor=000000&style=for-the-badge" alt="repos" /></a>
@@ -34,8 +31,8 @@ bigad@darknet:~$ whoami
 ```
 
 ```txt
-안녕하세요, Bigad입니다.
 Hi, I'm Bigad.
+안녕하세요, Bigad입니다.
 こんにちは、Bigadです。
 مرحبًا بكم
 ```
@@ -46,7 +43,7 @@ Hi, I'm Bigad.
 
 <div align="center">
 
-지금 쓰는 것들.
+What I use.
 
 <br/><br/>
 
@@ -68,25 +65,25 @@ Hi, I'm Bigad.
 
 ## `$ ls ~/projects`
 
-<div align="center">직접 만든 것들.</div>
+<div align="center">Things I built.</div>
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
-| 🌐 **[Real-Time Screen Translator](https://github.com/bigad2007/Real-Time-Screen-Translator-Chrome-Extension)** | 드래그한 텍스트와 페이지 전체를 실시간으로 오버레이 번역하는 크롬 확장 (Manifest V3) | `JavaScript` `CSS` `MV3` |
-| 🚻 **[화장실 지도](https://github.com/bigad2007/hwajangsil-jido)** · [Live](https://bigad2007.github.io/hwajangsil-jido/) | 전국 공중화장실 5만 5천여 곳을 내 위치 기준으로 찾아주는 지도 웹앱 — 필터·길안내·리뷰 | `HTML` `Leaflet` `OSRM` |
-| ⚖️ **[Discord Judge Bot](https://github.com/bigad2007/Discord-Judge-Bot)** | 신고 → 증거 → 반론 → AI 판결 → 타임아웃 집행까지 진행하는 교육용 모더레이션 봇 | `Python` `discord.py` `Groq` |
-| 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | 실시간 세계 분쟁·군사 상황을 추적하는 오픈소스 인텔리전스 대시보드 | `HTML` `JavaScript` |
-| 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | URL 하나로 로그인·버튼·링크·폼·성능까지 자동 점검하는 웹 QA 봇 | `HTML` `JavaScript` |
+| 🌐 **[Real-Time Screen Translator](https://github.com/bigad2007/Real-Time-Screen-Translator-Chrome-Extension)** | Chrome extension (MV3) that overlays live translation on selected text and whole pages | `JavaScript` `CSS` `MV3` |
+| 🚻 **[Restroom Map](https://github.com/bigad2007/hwajangsil-jido)** · [Live](https://bigad2007.github.io/hwajangsil-jido/) | Map web app for ~55,000 public restrooms across Korea — filters, routing and reviews | `HTML` `Leaflet` `OSRM` |
+| ⚖️ **[Discord Judge Bot](https://github.com/bigad2007/Discord-Judge-Bot)** | Educational moderation bot that runs report → evidence → rebuttal → AI verdict → timeout | `Python` `discord.py` `Groq` |
+| 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | Open-source intelligence dashboard tracking live global conflicts and military activity | `HTML` `JavaScript` |
+| 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | Web QA bot that checks login, buttons, links, forms and performance from a single URL | `HTML` `JavaScript` |
 
 <details>
-<summary><b>더 보기 — 작은 실험들</b></summary>
+<summary><b>more — small experiments</b></summary>
 
 <br/>
 
-- **[korea-API](https://github.com/bigad2007/korea-API)** — 한국 공공·금융·지도 공식 API 링크 모음
-- **[multi-game-presence](https://github.com/bigad2007/multi-game-presence)** — 실행 중인 게임을 감지해 디스코드 Rich Presence를 자동 전환
-- **[sentinel-ai-platform](https://github.com/bigad2007/sentinel-ai-platform)** — AI 기반 실시간 보안 분석·위협 탐지 대시보드 설계
-- **[Real-time-translator](https://github.com/bigad2007/Real-time-translator)** — 실시간 번역 웹앱 (크롬 확장 이전 버전)
+- **[korea-API](https://github.com/bigad2007/korea-API)** — Curated links to Korean public, finance and map APIs
+- **[multi-game-presence](https://github.com/bigad2007/multi-game-presence)** — Detects the game you are running and switches Discord Rich Presence
+- **[sentinel-ai-platform](https://github.com/bigad2007/sentinel-ai-platform)** — Design for an AI-driven real-time security analytics and threat detection dashboard
+- **[Real-time-translator](https://github.com/bigad2007/Real-time-translator)** — Live translation web app (the pre-extension version)
 
 </details>
 
@@ -118,9 +115,9 @@ Hi, I'm Bigad.
 
 <div align="center">
 
-연락은 GitHub로 — 이슈나 PR 환영.
+Reach me on GitHub — issues and PRs welcome.
 
-<a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/%EC%A0%84%EC%B2%B4_%EB%A0%88%ED%8F%AC_%EB%B3%B4%EA%B8%B0-9B5DE5?style=for-the-badge&labelColor=000000&logo=github&logoColor=00F5D4" alt="repositories" /></a>
+<a href="https://github.com/bigad2007?tab=repositories"><img src="https://img.shields.io/badge/See_all_repositories-9B5DE5?style=for-the-badge&labelColor=000000&logo=github&logoColor=00F5D4" alt="repositories" /></a>
 <a href="https://youtube.com/@bigad2007"><img src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=FFFFFF" alt="YouTube" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&section=footer&color=0:000000,50:0d0221,100:000000&stroke=00F5D4&strokeWidth=1&text=exit%200&fontSize=32&fontColor=00F5D4" alt="" />
