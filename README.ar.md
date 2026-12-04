@@ -7,7 +7,9 @@
 
 <p dir="ltr"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh.md">中文</a> · <b>العربية</b></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=%D8%A3%D8%A8%D8%B1%D9%85%D8%AC%20%D9%83%D9%87%D9%88%D8%A7%D9%8A%D8%A9&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=VERITAS+BIGAD&fontSize=64&fontColor=00F5D4&animation=fadeIn&desc=%D8%A3%D8%A8%D8%B1%D9%85%D8%AC%20%D9%83%D9%87%D9%88%D8%A7%D9%8A%D8%A9&descAlignY=72&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="VERITAS BIGAD" />
+
+<p dir="rtl"><i>نتخلّص من الزخارف غير الضرورية ونركّز على جوهر العمل وحده. لا نصنع الأشياء لنستعرضها، بل لنبني ما له قيمة حقيقية وما صُنع بإتقان.</i></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=9B5DE5&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%83%D9%85;Hi%2C%20I%27m%20Bigad.;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82" alt="typing" />
 
