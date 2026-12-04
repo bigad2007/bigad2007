@@ -7,9 +7,7 @@
 
 <p><a href="README.md">English</a> · <b>한국어</b> · <a href="README.ja.md">日本語</a> · <a href="README.zh.md">中文</a> · <a href="README.ar.md">العربية</a></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=VERITAS+BIGAD&fontSize=64&fontColor=00F5D4&animation=fadeIn&desc=%EC%B7%A8%EB%AF%B8%EB%A1%9C%20%EC%BD%94%EB%94%A9%ED%95%A9%EB%8B%88%EB%8B%A4&descAlignY=72&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="VERITAS BIGAD" />
-
-<p><i>거창한 겉치레는 빼고, 일의 본질에만 집중한다. 보여주기 위한 것이 아닌, 실제로 가치 있고 진짜 제대로 된 것만 만들자는 의미.</i></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:000000,50:0d0221,100:000000&text=Bigad&fontSize=94&fontColor=00F5D4&animation=fadeIn&desc=%EC%B7%A8%EB%AF%B8%EB%A1%9C%20%EC%BD%94%EB%94%A9%ED%95%A9%EB%8B%88%EB%8B%A4&descAlignY=77&descSize=19&stroke=9B5DE5&strokeWidth=2" alt="Bigad" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=9B5DE5&center=true&vCenter=true&width=780&height=96&lines=%24%20bigad%20--version;%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20Bigad%EC%9E%85%EB%8B%88%EB%8B%A4.;Hi%2C%20I%27m%20Bigad.;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Bigad%E3%81%A7%E3%81%99%E3%80%82;%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%83%D9%85" alt="typing" />
 
