@@ -74,7 +74,7 @@ Hi, I'm Bigad.
 | ⚖️ **[Discord Judge Bot](https://github.com/bigad2007/Discord-Judge-Bot)** | 신고 → 증거 → 반론 → AI 판결 → 타임아웃 집행까지 진행하는 교육용 모더레이션 봇 | `Python` `discord.py` `Groq` |
 | 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | 실시간 세계 분쟁·군사 상황을 추적하는 오픈소스 인텔리전스 대시보드 | `HTML` `JavaScript` |
 | 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | URL 하나로 로그인·버튼·링크·폼·성능까지 자동 점검하는 웹 QA 봇 | `HTML` `JavaScript` |
-| 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [Live](https://bigad2007.github.io/moto-atelier/) | 8개 브랜드·31대의 오토바이를 다크 쇼룸으로 정리한 아카이브 — 1969년부터 2027년까지, 제원·다각도 사진·4개국어 | `HTML` `CSS` `JavaScript` |
+| 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [Live](https://bigad2007.github.io/moto-atelier/) | 9개 브랜드·36대의 오토바이를 다크 쇼룸으로 정리한 아카이브 — 1972년부터 2027년까지, 제원·스펙 비교·다각도 사진·4개국어 | `HTML` `CSS` `JavaScript` |
 
 <details>
 <summary><b>더 보기 — 작은 실험들</b></summary>
