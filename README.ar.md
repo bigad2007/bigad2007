@@ -74,7 +74,7 @@ Hi, I'm Bigad.
 | ⚖️ **[Discord Judge Bot](https://github.com/bigad2007/Discord-Judge-Bot)** | بوت إشراف تعليمي يمضي بالمسار كاملًا: بلاغ ← دليل ← رد ← حكم بالذكاء الاصطناعي ← تنفيذ مهلة | `Python` `discord.py` `Groq` |
 | 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [مباشر](https://bigad2007.github.io/war-site/) | لوحة معلومات استخباراتية مفتوحة المصدر تتابع النزاعات والأوضاع العسكرية العالمية لحظة بلحظة | `HTML` `JavaScript` |
 | 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [مباشر](https://bigad2007.github.io/QA-bot/) | بوت فحص جودة للويب يتحقق من تسجيل الدخول والأزرار والروابط والنماذج والأداء من رابط واحد | `HTML` `JavaScript` |
-| 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [مباشر](https://bigad2007.github.io/moto-atelier/) | صالة عرض داكنة لأرشيف من 39 دراجة و9 ماركات — من 1972 إلى 2027، مع المواصفات والمقارنة الجانبية وصور من زوايا متعددة وأربع لغات | `HTML` `CSS` `JavaScript` |
+| 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [مباشر](https://bigad2007.github.io/moto-atelier/) | صالة عرض داكنة لأرشيف من 39 دراجة و9 ماركات — من 1969 إلى 2027، مع المواصفات والمقارنة الجانبية وصور من زوايا متعددة وأربع لغات | `HTML` `CSS` `JavaScript` |
 
 <details>
 <summary><b>المزيد — تجارب صغيرة</b></summary>
