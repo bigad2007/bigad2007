@@ -74,7 +74,7 @@ What I use.
 | ⚖️ **[Discord Judge Bot](https://github.com/bigad2007/Discord-Judge-Bot)** | Educational moderation bot that runs report → evidence → rebuttal → AI verdict → timeout | `Python` `discord.py` `Groq` |
 | 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | Open-source intelligence dashboard tracking live global conflicts and military activity | `HTML` `JavaScript` |
 | 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | Web QA bot that checks login, buttons, links, forms and performance from a single URL | `HTML` `JavaScript` |
-| 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [Live](https://bigad2007.github.io/moto-atelier/) | Dark showroom for 39 motorcycles from 9 makers — 1969 to 2027, with specs, side-by-side comparison and multi-angle photos in four languages | `HTML` `CSS` `JavaScript` |
+| 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [Live](https://bigad2007.github.io/moto-atelier/) | Dark showroom for 44 motorcycles from 9 makers — 1969 to 2027, with specs, side-by-side comparison and multi-angle photos in four languages | `HTML` `CSS` `JavaScript` |
 
 <details>
 <summary><b>more — small experiments</b></summary>
