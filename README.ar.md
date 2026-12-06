@@ -75,6 +75,7 @@ Hi, I'm Bigad.
 | 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [مباشر](https://bigad2007.github.io/war-site/) | لوحة معلومات استخباراتية مفتوحة المصدر تتابع النزاعات والأوضاع العسكرية العالمية لحظة بلحظة | `HTML` `JavaScript` |
 | 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [مباشر](https://bigad2007.github.io/QA-bot/) | بوت فحص جودة للويب يتحقق من تسجيل الدخول والأزرار والروابط والنماذج والأداء من رابط واحد | `HTML` `JavaScript` |
 | 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [مباشر](https://bigad2007.github.io/moto-atelier/) | صالة عرض داكنة لأرشيف من 44 دراجة و9 ماركات — من 1969 إلى 2027، مع المواصفات والمقارنة الجانبية وصور من زوايا متعددة وأربع لغات | `HTML` `CSS` `JavaScript` |
+| 🧭 **[TerraLens](https://github.com/bigad2007/terra-lens)** · [مباشر](https://bigad2007.github.io/terra-lens/) | أرشيف لصور السفر يقرأ EXIF وGPS ويضع المكان على خريطة OpenStreetMap، ويقيس الإطار عند غياب الإحداثيات — بأربع لغات | `HTML` `CSS` `JavaScript` |
 
 <details>
 <summary><b>المزيد — تجارب صغيرة</b></summary>

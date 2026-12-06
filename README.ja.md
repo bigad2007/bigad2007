@@ -75,6 +75,7 @@ Hi, I'm Bigad.
 | 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | 世界の紛争・軍事状況をリアルタイムで追うオープンソース・インテリジェンス・ダッシュボード | `HTML` `JavaScript` |
 | 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | URLひとつでログイン・ボタン・リンク・フォーム・性能まで自動点検するWeb QAボット | `HTML` `JavaScript` |
 | 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [Live](https://bigad2007.github.io/moto-atelier/) | 9ブランド・44台のバイクを暗いショールームに並べたアーカイブ — 1969年から2027年まで、スペック・横並び比較・多角度写真・4言語 | `HTML` `CSS` `JavaScript` |
+| 🧭 **[TerraLens](https://github.com/bigad2007/terra-lens)** · [Live](https://bigad2007.github.io/terra-lens/) | 旅の写真に残った EXIF と GPS を読み、OpenStreetMap の地図に載せる写真アーカイブ — 座標がなければ画面を測って手がかりを示す、4言語 | `HTML` `CSS` `JavaScript` |
 
 <details>
 <summary><b>もっと見る — 小さな実験</b></summary>
