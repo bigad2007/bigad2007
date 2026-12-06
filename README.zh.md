@@ -76,7 +76,6 @@ Hi, I'm Bigad.
 | 🛰 **[MONITOR v2](https://github.com/bigad2007/war-site)** · [Live](https://bigad2007.github.io/war-site/) | 实时追踪全球冲突与军事动态的开源情报面板 | `HTML` `JavaScript` |
 | 🤖 **[bi bot](https://github.com/bigad2007/QA-bot)** · [Live](https://bigad2007.github.io/QA-bot/) | 输入一个 URL，自动检查登录、按钮、链接、表单和性能的网页 QA 机器人 | `HTML` `JavaScript` |
 | 🏍 **[Moto Atelier](https://github.com/bigad2007/moto-atelier)** · [Live](https://bigad2007.github.io/moto-atelier/) | 把 9 个品牌、44 台摩托车陈列成暗色展厅的档案 —— 1969 至 2027 年，规格、并排对比、多角度照片、四种语言 | `HTML` `CSS` `JavaScript` |
-| 🧭 **[TerraLens](https://github.com/bigad2007/terra-lens)** · [Live](https://bigad2007.github.io/terra-lens/) | 读取旅行照片中的 EXIF 与 GPS，把地点放到 OpenStreetMap 地图上的照片档案 —— 没有坐标时测量画面并给出线索，四种语言 | `HTML` `CSS` `JavaScript` |
 
 <details>
 <summary><b>更多 — 小实验</b></summary>
