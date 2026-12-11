@@ -94,8 +94,8 @@ What I use.
 
 <div align="center">
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=bigad2007&show_icons=true&hide=contribs&hide_rank=true&bg_color=000000&title_color=00F5D4&icon_color=9B5DE5&text_color=c9d6df&hide_border=true" alt="stats" />
-<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bigad2007&layout=compact&langs_count=8&card_width=420&bg_color=000000&title_color=00F5D4&text_color=c9d6df&hide_border=true" alt="top languages" />
+<img height="168" src="assets/github-stats.svg" alt="stats" />
+<img height="168" src="assets/top-langs.svg" alt="top languages" />
 
 <br/>
 
