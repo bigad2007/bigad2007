@@ -1,0 +1,49 @@
+name: Update profile stats
+
+# Rebuilds assets/github-stats.svg and assets/top-langs.svg from the GitHub API
+# once a day, so the profile cards never depend on an external image service.
+
+on:
+  schedule:
+    # 21:00 UTC = 06:00 KST
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stat cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_USER: bigad2007
+        run: python3 scripts/generate_stats.py
+
+      - name: Commit updated cards
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain -- assets/github-stats.svg assets/top-langs.svg)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git add assets/github-stats.svg assets/top-langs.svg
+          git commit -m "chore(stats): refresh profile cards"
+          git push
