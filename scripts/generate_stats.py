@@ -313,6 +313,13 @@ def stats_svg(d: dict) -> str:
 """
 
 
+def pct_label(pct: float) -> str:
+    """0.03% would print as 0.0%, which reads as nothing: show a bound instead."""
+    if pct < 0.05:
+        return "<0.1%"
+    return f"{pct:.1f}%"
+
+
 def top_langs_svg(d: dict) -> str:
     w, h = 420, 168
     langs = d["languages"] or []
@@ -337,7 +344,7 @@ def top_langs_svg(d: dict) -> str:
             f'fill="{BODY}" letter-spacing="0.3">{escape(name)}</text>')
         body.append(
             f'<text x="{bar_right}" y="{top + 8:.1f}" font-family="{FONT}" font-size="10.5" '
-            f'fill="{MUTED}" text-anchor="end">{pct:.1f}%</text>')
+            f'fill="{MUTED}" text-anchor="end">{escape(pct_label(pct))}</text>')
         body.append(
             f'<rect x="{bar_left}" y="{top + 12:.1f}" width="{bar_right - bar_left}" '
             f'height="5" rx="2.5" fill="{PANEL}"/>')
@@ -357,7 +364,7 @@ def top_langs_svg(d: dict) -> str:
     <circle cx="30" cy="12" r="120" fill="url(#tl-glow2)"/>
     <circle cx="392" cy="170" r="120" fill="url(#tl-glow)"/>
     <rect width="{w}" height="2" fill="url(#tl-edge)"/>
-{header('tl', 'top languages', f'// {d["lang_repos"]} repos', d['generated'], w)}
+{header('tl', 'top languages', '// by bytes', d['generated'], w)}
 {chr(10).join('    ' + line for line in body)}
   </g>
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="10" fill="none" stroke="{BORDER}"/>
